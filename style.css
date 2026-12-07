@@ -1,0 +1,208 @@
+/* Palette: Satma rust #9A3C26, warm cream #F4F4EE,
+   sage #52796F, blue #33658A, and near-black #0F0E0E. */
+
+body {
+    margin: 0;
+    background-color: #F4F4EE;
+    color: #0F0E0E;
+    font-family: "Poppins", Arial, sans-serif;
+    font-size: 16px;
+}
+
+a {
+    color: #9A3C26;
+    font-weight: 500;
+}
+
+a:hover {
+    color: #52796F;
+}
+
+.site-header {
+    position: sticky;
+    top: 0;
+    background-color: #F4F4EE;
+    border-bottom: 1px solid #d9d8cf;
+}
+
+.navbar-row {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    justify-content: space-between;
+    padding-top: 8px;
+    padding-bottom: 8px;
+}
+
+.brand-mark,
+.footer-mark {
+    display: block;
+}
+
+.nav-links {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    gap: 12px 22px;
+}
+
+.nav-links a {
+    color: #0F0E0E;
+}
+
+.nav-links a:hover {
+    color: #9A3C26;
+}
+
+.button {
+    display: inline-block;
+    padding: 12px 22px;
+    border: 1px solid #9A3C26;
+    background-color: #9A3C26;
+    color: #F4F4EE;
+    font-weight: 500;
+    text-align: center;
+}
+
+.button:hover,
+.button:active {
+    background-color: #52796F;
+    border-color: #52796F;
+    color: #F4F4EE;
+}
+
+.button-small {
+    padding: 8px 14px;
+}
+
+.hero-section {
+    padding-top: 64px;
+    padding-bottom: 64px;
+}
+
+.hero-copy {
+    padding-top: 16px;
+    padding-bottom: 16px;
+}
+
+h1,
+h2,
+h3 {
+    color: #0F0E0E;
+    font-weight: 500;
+}
+
+h1 {
+    margin-top: 0;
+    margin-bottom: 20px;
+    font-size: 44px;
+}
+
+h2 {
+    margin-top: 0;
+    margin-bottom: 16px;
+    font-size: 24px;
+}
+
+.eyebrow {
+    margin-bottom: 10px;
+    color: #52796F;
+    font-size: 16px;
+    font-weight: 500;
+}
+
+.intro-copy {
+    margin-bottom: 26px;
+}
+
+.product-section {
+    padding-top: 68px;
+    padding-bottom: 68px;
+    background-color: #e7e9df;
+}
+
+.product-copy {
+    padding-top: 12px;
+    padding-bottom: 12px;
+}
+
+.price {
+    margin-top: 12px;
+    margin-bottom: 20px;
+    color: #9A3C26;
+    font-size: 24px;
+    font-weight: 500;
+}
+
+.small-note {
+    margin-top: 14px;
+}
+
+.about-section {
+    padding-top: 72px;
+    padding-bottom: 72px;
+}
+
+.text-link {
+    display: inline-block;
+    margin-top: 8px;
+}
+
+.instagram-section {
+    padding-top: 64px;
+    padding-bottom: 64px;
+    background-color: #33658A;
+    color: #F4F4EE;
+    text-align: center;
+}
+
+.instagram-box h2,
+.instagram-box .eyebrow {
+    color: #F4F4EE;
+}
+
+.instagram-box p {
+    margin-right: auto;
+    margin-left: auto;
+}
+
+.button-light {
+    margin-top: 10px;
+    border-color: #F4F4EE;
+    background-color: #F4F4EE;
+    color: #0F0E0E;
+}
+
+.button-light:hover,
+.button-light:active {
+    border-color: #9A3C26;
+    background-color: #9A3C26;
+    color: #F4F4EE;
+}
+
+.site-footer {
+    padding-top: 20px;
+    padding-bottom: 20px;
+    background-color: #0F0E0E;
+    color: #F4F4EE;
+}
+
+.footer-row {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    justify-content: space-between;
+    gap: 12px;
+}
+
+.footer-row p {
+    margin: 0;
+}
+
+.footer-row a {
+    color: #F4F4EE;
+}
+
+.footer-row a:hover {
+    color: #d9a18f;
+}
