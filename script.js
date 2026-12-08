@@ -10,9 +10,19 @@ document.addEventListener("DOMContentLoaded", function () {
 
             if (navMenu.classList.contains("menu-open")) {
                 menuButton.innerText = "Close menu";
+                menuButton.setAttribute("aria-expanded", "true");
             } else {
                 menuButton.innerText = "Open menu";
+                menuButton.setAttribute("aria-expanded", "false");
             }
+        });
+
+        navMenu.querySelectorAll("a").forEach(function (link) {
+            link.addEventListener("click", function () {
+                navMenu.classList.remove("menu-open");
+                menuButton.innerText = "Open menu";
+                menuButton.setAttribute("aria-expanded", "false");
+            });
         });
     }
 
