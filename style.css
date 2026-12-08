@@ -24,6 +24,8 @@ a:hover {
 
 .entry-logo {
     display: inline-block;
+    padding: 12px;
+    background-color: #9A3C26;
 }
 
 .site-header {
@@ -36,14 +38,16 @@ a:hover {
 .header-content {
     display: flex;
     flex-wrap: wrap;
+    flex-direction: column;
     align-items: center;
-    justify-content: center;
     padding-top: 8px;
     padding-bottom: 8px;
 }
 
 .main-logo {
     display: block;
+    padding: 4px;
+    background-color: #9A3C26;
 }
 
 .menu-toggle {
@@ -89,7 +93,8 @@ a:hover {
 }
 
 h1,
-h2 {
+h2,
+h3 {
     color: #0F0E0E;
     font-weight: 500;
 }
@@ -97,19 +102,32 @@ h2 {
 h1 {
     margin-top: 0;
     margin-bottom: 16px;
-    font-size: 44px;
+    font-size: 42px;
 }
 
 h2 {
     margin-top: 0;
-    margin-bottom: 16px;
+    margin-bottom: 20px;
     font-size: 24px;
+}
+
+h3 {
+    margin-top: 8px;
+    margin-bottom: 8px;
+    font-size: 20px;
 }
 
 .eyebrow {
     margin-bottom: 10px;
     color: #52796F;
     font-size: 16px;
+    font-weight: 500;
+}
+
+.hero-action-copy,
+.story-signoff {
+    color: #9A3C26;
+    font-size: 20px;
     font-weight: 500;
 }
 
@@ -190,15 +208,42 @@ h2 {
     margin-top: 14px;
 }
 
+.moments-section {
+    padding-top: 60px;
+    padding-bottom: 60px;
+}
+
+.moments-section > .container > .eyebrow {
+    color: #9A3C26;
+}
+
+.moment-card {
+    padding: 12px;
+    background-color: #F4F4EE;
+}
+
+.moment-image {
+    display: block;
+}
+
+.moment-copy {
+    padding: 4px 4px 0 4px;
+}
+
+.moment-copy p {
+    margin-bottom: 4px;
+}
+
 .story-section {
     padding-top: 60px;
     padding-bottom: 60px;
+    background-color: #e9ebe4;
 }
 
 .instagram-section {
     padding-top: 48px;
     padding-bottom: 48px;
-    background-color: #e9ebe4;
+    background-color: #F4F4EE;
     color: #0F0E0E;
     text-align: center;
 }
@@ -249,7 +294,7 @@ h2 {
 
 @media (min-width: 768px) {
     .header-content {
-        justify-content: space-between;
+        justify-content: center;
     }
 
     .menu-toggle {

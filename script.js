@@ -1,4 +1,4 @@
-/* The menu and product photo controls are below. */
+/* The mobile menu and product photo controls are below. */
 
 document.addEventListener("DOMContentLoaded", function () {
     const menuButton = document.getElementById("menu-toggle");
