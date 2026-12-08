@@ -4,6 +4,7 @@ Folder structure
 
 satma-website/
     index.html
+    home.html
     style.css
     script.js
     README.txt
@@ -12,6 +13,8 @@ satma-website/
         satma-inhaler-plants.png
         satma-inhaler-closeup.png
 
-Open index.html in a browser to view the landing page.
-The Instagram buttons open Satma's Instagram page.
-The Bootstrap stylesheet and Poppins font load from their official online sources.
+Open index.html to see the logo entry page.
+Click the logo to open home.html, the main Satma landing page.
+The main page has a mobile navigation toggle and product photo controls.
+All page and image paths are relative to this folder.
+Bootstrap CSS and the Poppins font load from online CDNs.

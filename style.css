@@ -1,4 +1,4 @@
-/* Palette: Satma rust #9A3C26, warm cream #F4F4EE,
+/* Palette: cream #F4F4EE, Satma rust #9A3C26,
    sage #52796F, blue #33658A, and near-black #0F0E0E. */
 
 body {
@@ -18,83 +18,85 @@ a:hover {
     color: #52796F;
 }
 
+.entry-page {
+    background-color: #F4F4EE;
+}
+
+.entry-logo {
+    display: inline-block;
+}
+
 .site-header {
     position: sticky;
     top: 0;
     background-color: #F4F4EE;
-    border-bottom: 1px solid #d9d8cf;
+    border-bottom: 1px solid #deddd5;
 }
 
-.navbar-row {
+.header-content {
     display: flex;
     flex-wrap: wrap;
     align-items: center;
-    justify-content: space-between;
+    justify-content: center;
     padding-top: 8px;
     padding-bottom: 8px;
 }
 
-.brand-mark,
-.footer-mark {
+.main-logo {
     display: block;
 }
 
-.nav-links {
-    display: flex;
-    flex-wrap: wrap;
-    align-items: center;
-    gap: 12px 22px;
+.menu-toggle {
+    display: inline-block;
+    margin: 4px 10px;
+    padding: 8px 14px;
+    border: 1px solid #52796F;
+    background-color: #F4F4EE;
+    color: #0F0E0E;
+    font-family: inherit;
+    font-size: 16px;
 }
 
-.nav-links a {
+.nav-menu {
+    display: none;
+    flex-wrap: wrap;
+    align-items: center;
+    justify-content: center;
+    gap: 8px 22px;
+    padding: 8px;
+}
+
+.nav-menu a {
     color: #0F0E0E;
 }
 
-.nav-links a:hover {
+.nav-menu a:hover {
     color: #9A3C26;
 }
 
-.button {
-    display: inline-block;
-    padding: 12px 22px;
-    border: 1px solid #9A3C26;
-    background-color: #9A3C26;
-    color: #F4F4EE;
-    font-weight: 500;
-    text-align: center;
-}
-
-.button:hover,
-.button:active {
-    background-color: #52796F;
-    border-color: #52796F;
-    color: #F4F4EE;
-}
-
-.button-small {
-    padding: 8px 14px;
+.nav-menu.menu-open {
+    display: flex;
 }
 
 .hero-section {
-    padding-top: 64px;
-    padding-bottom: 64px;
+    padding-top: 48px;
+    padding-bottom: 48px;
 }
 
 .hero-copy {
-    padding-top: 16px;
-    padding-bottom: 16px;
+    padding-top: 12px;
+    padding-bottom: 12px;
 }
 
 h1,
-h2,
-h3 {
+h2 {
     color: #0F0E0E;
     font-weight: 500;
 }
 
 h1 {
     margin-top: 0;
-    margin-bottom: 20px;
+    margin-bottom: 16px;
     font-size: 44px;
 }
 
@@ -111,14 +113,64 @@ h2 {
     font-weight: 500;
 }
 
-.intro-copy {
-    margin-bottom: 26px;
+.button {
+    display: inline-block;
+    margin-top: 12px;
+    padding: 12px 22px;
+    border: 1px solid #9A3C26;
+    background-color: #9A3C26;
+    color: #F4F4EE;
+    font-weight: 500;
+    text-align: center;
+}
+
+.button:hover,
+.button:active {
+    border-color: #52796F;
+    background-color: #52796F;
+    color: #F4F4EE;
 }
 
 .product-section {
-    padding-top: 68px;
-    padding-bottom: 68px;
-    background-color: #e7e9df;
+    padding-top: 48px;
+    padding-bottom: 48px;
+    background-color: #e9ebe4;
+}
+
+.product-gallery {
+    background-color: #F4F4EE;
+}
+
+.product-image {
+    display: block;
+}
+
+.photo-caption {
+    margin-top: 12px;
+    margin-bottom: 8px;
+    color: #52796F;
+}
+
+.gallery-controls {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: space-between;
+    gap: 8px;
+}
+
+.gallery-button {
+    padding: 10px 14px;
+    border: 1px solid #52796F;
+    background-color: #F4F4EE;
+    color: #0F0E0E;
+    font-family: inherit;
+    font-size: 16px;
+}
+
+.gallery-button:hover,
+.gallery-button:active {
+    background-color: #52796F;
+    color: #F4F4EE;
 }
 
 .product-copy {
@@ -128,7 +180,7 @@ h2 {
 
 .price {
     margin-top: 12px;
-    margin-bottom: 20px;
+    margin-bottom: 12px;
     color: #9A3C26;
     font-size: 24px;
     font-weight: 500;
@@ -138,39 +190,31 @@ h2 {
     margin-top: 14px;
 }
 
-.about-section {
-    padding-top: 72px;
-    padding-bottom: 72px;
-}
-
-.text-link {
-    display: inline-block;
-    margin-top: 8px;
+.story-section {
+    padding-top: 60px;
+    padding-bottom: 60px;
 }
 
 .instagram-section {
-    padding-top: 64px;
-    padding-bottom: 64px;
-    background-color: #33658A;
-    color: #F4F4EE;
+    padding-top: 48px;
+    padding-bottom: 48px;
+    background-color: #e9ebe4;
+    color: #0F0E0E;
     text-align: center;
 }
 
-.instagram-box h2,
-.instagram-box .eyebrow {
-    color: #F4F4EE;
+.instagram-box h2 {
+    color: #0F0E0E;
 }
 
-.instagram-box p {
-    margin-right: auto;
-    margin-left: auto;
+.instagram-box .eyebrow {
+    color: #33658A;
 }
 
 .button-light {
-    margin-top: 10px;
-    border-color: #F4F4EE;
+    border-color: #33658A;
     background-color: #F4F4EE;
-    color: #0F0E0E;
+    color: #33658A;
 }
 
 .button-light:hover,
@@ -187,22 +231,42 @@ h2 {
     color: #F4F4EE;
 }
 
-.footer-row {
+.footer-content {
     display: flex;
     flex-wrap: wrap;
     align-items: center;
     justify-content: space-between;
-    gap: 12px;
+    gap: 10px;
 }
 
-.footer-row p {
-    margin: 0;
-}
-
-.footer-row a {
+.footer-content a {
     color: #F4F4EE;
 }
 
-.footer-row a:hover {
-    color: #d9a18f;
+.footer-content a:hover {
+    color: #d7b3a8;
+}
+
+@media (min-width: 768px) {
+    .header-content {
+        justify-content: space-between;
+    }
+
+    .menu-toggle {
+        display: none;
+    }
+
+    .nav-menu {
+        display: flex;
+    }
+
+    .hero-section {
+        padding-top: 72px;
+        padding-bottom: 72px;
+    }
+
+    .product-section {
+        padding-top: 68px;
+        padding-bottom: 68px;
+    }
 }
